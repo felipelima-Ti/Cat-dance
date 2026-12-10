@@ -21,6 +21,7 @@
 A cada nota acertada, o gato acompanha o ritmo com seus movimentos de dança, tornando a experiência divertida e dinâmica.
 
 Teste sua precisão, mantenha sequências de acertos e alcance a maior pontuação possível!
+**OBS ==> E RECOMENDADO DESATIVAR ACELERAÇAO DE HARDWARE PARA MELHOR EXPERIÊNCIA**
 
 ## ✨ Funcionalidades
 
